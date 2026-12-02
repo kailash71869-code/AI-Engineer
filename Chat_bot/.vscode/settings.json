@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "python.venvPath": "${workspaceFolder}",
+    "python.terminal.activateEnvironment": true,
+    "pylint.importStrategy": "fromEnvironment",
+    "pylint.interpreter": [
+        "${workspaceFolder}/.venv/Scripts/python.exe"
+    ]
+}

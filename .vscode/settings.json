@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/Chat_bot/.venv/Scripts/python.exe",
+    "python.venvPath": "${workspaceFolder}/Chat_bot",
+    "python.terminal.activateEnvironment": true,
+    "pylint.importStrategy": "fromEnvironment",
+    "pylint.interpreter": [
+        "${workspaceFolder}/Chat_bot/.venv/Scripts/python.exe"
+    ]
+}
